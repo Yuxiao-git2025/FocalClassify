@@ -76,16 +76,6 @@ Both methods use the same abbreviations in this repository:
 | TF | thrust fault |
 | U | unclassified, Zoback only |
 
-## Running the Examples
-
-```matlab
-cd('C:\MATLAB\MyMechanismFunc\FocalClassify')
-Main
-```
-
-The script writes classification tables to `Output/`. Figures can be
-exported by enabling the `exportgraphics` calls in `Main.m`.
-
 ## References
 
 - Amelung, F., King, G., 1997. Large-scale tectonic deformation inferred
