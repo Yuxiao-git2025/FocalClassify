@@ -9,6 +9,8 @@ mechanisms:
 Both methods describe the style of faulting from the orientation of the
 double-couple source. They do not use the scalar seismic moment or the
 magnitude of the tectonic stress.
+<img width="900" height="600" alt="Fig3_Compare" src="https://github.com/user-attachments/assets/ebcf5769-7d9b-4d1e-ad2a-660297ff19aa" />
+<img width="900" height="310" alt="Fig4_StrainRosette" src="https://github.com/user-attachments/assets/daed0551-5f5e-4ce3-85be-cf83f9d694b5" />
 
 ## Zoback (1992)
 
